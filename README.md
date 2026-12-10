@@ -6,9 +6,7 @@ ChargeHub is a Flutter application for discovering nearby electric vehicle (EV) 
 
 - Discover charging stations around the user's location.
 - Display station locations on a map.
-- Integrate charging-station data from OpenStreetMap (OSM) and Open Charge Map.
-- Keep presentation, domain, and data responsibilities separated.
-- Manage application state with Riverpod.
+- Integrate charging-station data from Open Street Map, Open Charge Map and local dataset.
 
 ## Tech stack
 
