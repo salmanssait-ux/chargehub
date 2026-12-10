@@ -31,12 +31,3 @@ ChargeHub is a Flutter application for discovering nearby electric vehicle (EV) 
    flutter pub get
    flutter run
    ```
-
-## Development checks
-
-Run static analysis and tests before submitting changes:
-
-```bash
-flutter analyze
-flutter test
-```
