@@ -24,19 +24,13 @@ ChargeHub is a Flutter application for discovering nearby electric vehicle (EV) 
 
 1. Install Flutter and the Dart SDK version specified in `pubspec.yaml`.
 2. Clone this repository.
-3. Create a local `.env` file using the project's required environment variable names. Do not commit the local file.
+3. Create a local `.env` file using the project's required environment variable names.
 4. Fetch packages and run the app:
 
    ```bash
    flutter pub get
    flutter run
    ```
-
-## Environment and secrets
-
-The application declares `.env` as a Flutter asset. Keep the local file out of version control and provide only configuration that is safe to distribute with a client application.
-
-**Do not put passwords, service-role keys, private API credentials, or other privileged secrets in a Flutter app.** Assets bundled into a client application can be extracted. Protect Supabase data with appropriately configured Row Level Security (RLS) policies.
 
 ## Development checks
 
